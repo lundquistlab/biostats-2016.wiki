@@ -1,4 +1,3 @@
-#Books
 Books that may be useful for assignments and projects:
 
 ##Statistics Books
