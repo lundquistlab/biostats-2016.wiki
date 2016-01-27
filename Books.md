@@ -6,4 +6,4 @@ Books that may be useful for assignments and projects:
 [The Practical Statistician](http://www.amazon.com/The-Practical-Statistician-Simplified-Statistics/dp/0818501278)
 by Marigold Linton and Phillip S. Gallo Jr.
 
-
+[Reasoning With Statistics](http://www.amazon.com/Reasoning-With-Statistics-Quantitative-Research/dp/0155068156) by Frederick Williams
