@@ -19,3 +19,7 @@ Software that may be useful (or necessary) for assignments:
 [Neovim](https://github.com/neovim/neovim)
 
 [Emacs](https://www.gnu.org/software/emacs/)
+
+##GitHub
+
+[GitHub Desktop](https://desktop.github.com)
