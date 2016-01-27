@@ -1,5 +1,3 @@
-#Web Pages
-
 Sites that you may find useful when writing your prototypes:
 
 ##R specific sites
