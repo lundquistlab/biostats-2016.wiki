@@ -7,3 +7,11 @@ Books that may be useful for assignments and projects:
 by Marigold Linton and Phillip S. Gallo Jr.
 
 [Reasoning With Statistics](http://www.amazon.com/Reasoning-With-Statistics-Quantitative-Research/dp/0155068156) by Frederick Williams
+
+##Books Using R
+
+[A Beginner’s Guide to R](http://ibi.cqupt.edu.cn/download/computer/R/R+for+beginners.pdf) by Alain F. Zuur, Elena N. Ieno, Erik H.W.G. Meesters
+
+[The R Book](www.wiley.com/WileyCDA/WileyTitle/p…) by Michael J. Crawley
+
+[Ecological Models and Data in R](http://ms.mcmaster.ca/~bolker/emdbook/) by Benjamin M. Bolker
